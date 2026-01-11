@@ -1,0 +1,95 @@
+.list-filtering {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.list-filtering h2 {
+    text-align: center;
+    color: #4a5568;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.controls select,
+.controls input {
+    padding: 12px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.controls select:focus,
+.controls input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #f7fafc;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.item-list {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.item-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 12px;
+    background: #f8f9ff;
+    transition: all 0.3s ease;
+    border-left: 4px solid #667eea;
+}
+
+.item-list li.fruit {
+    border-left-color: #f093fb;
+    background: #fdf2f8;
+}
+
+.item-list li.vegetable {
+    border-left-color: #48bb78;
+    background: #f0fff4;
+}
+
+.item-list li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.name {
+    font-weight: 600;
+    flex: 1;
+}
+
+.category {
+    margin: 0 1rem;
+    opacity: 0.8;
+}
+
+.price {
+    font-weight: bold;
+    color: #48bb78;
+}
